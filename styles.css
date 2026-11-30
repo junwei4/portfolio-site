@@ -144,18 +144,25 @@ button { font: inherit; }
   list-style: none;
 }
 .sidebar-list li {
+  border-bottom: 1px solid rgb(255 255 255 / 17%);
+}
+.sidebar-list li:last-child { border-bottom: 0; }
+.sidebar-link {
   display: flex;
   min-height: 53px;
   gap: 10px;
   align-items: center;
   justify-content: space-between;
   padding: 9px 11px 9px 14px;
-  border-bottom: 1px solid rgb(255 255 255 / 17%);
   background: linear-gradient(90deg, rgb(255 255 255 / 9%), transparent 90%);
+  color: inherit;
   font-size: 13px;
   line-height: 1.35;
+  transition: background .15s ease;
 }
-.sidebar-list li:last-child { border-bottom: 0; }
+.sidebar-link:hover, .sidebar-link.active {
+  background: linear-gradient(90deg, rgb(255 255 255 / 22%), rgb(255 255 255 / 6%));
+}
 .sidebar-icon {
   display: grid;
   width: 31px;
