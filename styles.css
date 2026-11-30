@@ -227,6 +227,19 @@ button { font: inherit; }
   font-size: 15px;
   line-height: 1.6;
 }
+.business-project-video-title {
+  margin: 24px 0 12px;
+  font-size: 19px;
+  font-weight: 400;
+}
+.business-project-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgb(35 52 71 / 20%);
+  border-radius: 4px;
+  background: #233447;
+}
 .business-project-link {
   display: inline-block;
   padding: 10px 15px;
