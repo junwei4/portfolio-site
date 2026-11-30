@@ -76,7 +76,7 @@ button { font: inherit; }
 .nav-frame {
   overflow: hidden;
   border: 1px solid #758a9b;
-  border-radius: 7px 7px 2px 2px;
+  border-radius: 7px;
   background: #dce5f1;
   box-shadow: 0 2px 5px rgb(19 47 67 / 33%), inset 0 1px 1px #fff;
 }
@@ -266,7 +266,7 @@ button { font: inherit; }
   .page-shell { width: calc(100% - 20px); padding: 12px 10px 0; }
   .brand-row { height: 66px; padding: 0 5px 8px; }
   .wordmark { gap: 8px; font-size: 26px; }
-  .nav-frame { border-radius: 5px 5px 2px 2px; }
+  .nav-frame { border-radius: 5px; }
   .site-nav {
     align-items: stretch;
     flex-direction: column;
