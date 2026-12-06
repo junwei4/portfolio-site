@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#347e9b">
     <title>Personal Projects — Junwei</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="page-shell">
@@ -21,7 +22,7 @@
           </nav>
         </div>
       </header>
-      <main class="sidebar-layout">
+      <main class="sidebar-layout business-layout">
         <aside class="project-sidebar" aria-labelledby="sidebar-title">
           <h1 id="sidebar-title">Personal Projects</h1>
           <ul class="sidebar-list">
@@ -32,6 +33,77 @@
             <li><a class="sidebar-link" href="projects5.html"><span>Audio Shenanigans</span><span class="sidebar-icon" aria-hidden="true">05</span></a></li>
           </ul>
         </aside>
+        <section class="business-project wallpaper-project" aria-label="Electronics Repair and Restoration">
+          <h2 class="wallpaper-section-title">Device maintenance and upgrades</h2>
+          <p class="business-project-description">
+            I often restore older devices by cleaning them out, replacing CMOS batteries, and applying fresh thermal paste. When it is financially feasible and can meaningfully improve performance or the user experience, I also upgrade components.
+          </p>
+          <div
+            class="media-carousel"
+            data-carousel
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Photos of device cleaning, thermal paste replacement, and upgrades"
+            tabindex="0"
+          >
+            <div class="carousel-viewport" id="electronics-thermal-slides">
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 4">
+                <img src="electronics_media/thermal1.jpg" alt="Device maintenance and thermal paste replacement, photo 1 of 4">
+                <figcaption>Device maintenance and upgrades · 1 of 4</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 4" hidden>
+                <img src="electronics_media/thermal2.jpg" alt="Device maintenance and thermal paste replacement, photo 2 of 4">
+                <figcaption>Device maintenance and upgrades · 2 of 4</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 4" hidden>
+                <img src="electronics_media/thermal3.jpg" alt="Device maintenance and thermal paste replacement, photo 3 of 4">
+                <figcaption>Device maintenance and upgrades · 3 of 4</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="4 of 4" hidden>
+                <img src="electronics_media/thermal4.jpg" alt="Device maintenance and thermal paste replacement, photo 4 of 4">
+                <figcaption>Device maintenance and upgrades · 4 of 4</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button" type="button" data-carousel-previous aria-controls="electronics-thermal-slides" aria-label="Previous device maintenance photo">← Previous</button>
+              <span class="carousel-status" data-carousel-status aria-live="polite" aria-atomic="true">1 of 4</span>
+              <button class="carousel-button" type="button" data-carousel-next aria-controls="electronics-thermal-slides" aria-label="Next device maintenance photo">Next →</button>
+            </div>
+          </div>
+
+          <h2 class="wallpaper-section-title">Laptop screen replacement</h2>
+          <p class="business-project-description">
+            These photos show me replacing a broken screen on a laptop I got from a friend. I have also replaced or upgraded screens on phones and other laptops.
+          </p>
+          <div
+            class="media-carousel"
+            data-carousel
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Photos of a laptop screen replacement"
+            tabindex="0"
+          >
+            <div class="carousel-viewport" id="electronics-screen-slides">
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
+                <img src="electronics_media/screen1.jpg" alt="Replacing a broken laptop screen, photo 1 of 3">
+                <figcaption>Laptop screen replacement · 1 of 3</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+                <img src="electronics_media/screen2.jpg" alt="Replacing a broken laptop screen, photo 2 of 3">
+                <figcaption>Laptop screen replacement · 2 of 3</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+                <img src="electronics_media/screen3.jpg" alt="Replacing a broken laptop screen, photo 3 of 3">
+                <figcaption>Laptop screen replacement · 3 of 3</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button" type="button" data-carousel-previous aria-controls="electronics-screen-slides" aria-label="Previous laptop screen replacement photo">← Previous</button>
+              <span class="carousel-status" data-carousel-status aria-live="polite" aria-atomic="true">1 of 3</span>
+              <button class="carousel-button" type="button" data-carousel-next aria-controls="electronics-screen-slides" aria-label="Next laptop screen replacement photo">Next →</button>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   </body>
