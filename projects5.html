@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#347e9b">
     <title>Personal Projects — Junwei</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="page-shell">
@@ -21,7 +22,7 @@
           </nav>
         </div>
       </header>
-      <main class="sidebar-layout">
+      <main class="sidebar-layout business-layout">
         <aside class="project-sidebar" aria-labelledby="sidebar-title">
           <h1 id="sidebar-title">Personal Projects</h1>
           <ul class="sidebar-list">
@@ -32,6 +33,64 @@
             <li><a class="sidebar-link active" href="projects5.html" aria-current="page"><span>Audio Shenanigans</span><span class="sidebar-icon" aria-hidden="true">05</span></a></li>
           </ul>
         </aside>
+        <section class="business-project wallpaper-project" aria-label="Audio Shenanigans">
+          <h2 class="wallpaper-section-title">Audio Shenanigans</h2>
+          <p class="business-project-description">
+            This isn't one project in particular, but rather a collection of photos of me tinkering with speakers from various devices.
+          </p>
+          <div
+            class="media-carousel"
+            data-carousel
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Photos of speaker projects"
+            tabindex="0"
+          >
+            <div class="carousel-viewport" id="speaker-gallery-slides">
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="1 of 9">
+                <img src="speaker_media/speaker1.jpg" alt="Speaker tinkering photo 1 of 9">
+                <figcaption>Speaker tinkering · 1 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="2 of 9" hidden>
+                <img src="speaker_media/speaker2.jpg" alt="Speaker tinkering photo 2 of 9">
+                <figcaption>Speaker tinkering · 2 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="3 of 9" hidden>
+                <img src="speaker_media/speaker3.jpg" alt="Speaker tinkering photo 3 of 9">
+                <figcaption>Speaker tinkering · 3 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="4 of 9" hidden>
+                <img src="speaker_media/speaker4.jpg" alt="Speaker tinkering photo 4 of 9">
+                <figcaption>Speaker tinkering · 4 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="5 of 9" hidden>
+                <img src="speaker_media/speaker5.jpg" alt="Speaker tinkering photo 5 of 9">
+                <figcaption>Speaker tinkering · 5 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="6 of 9" hidden>
+                <img src="speaker_media/speaker6.jpg" alt="Speaker tinkering photo 6 of 9">
+                <figcaption>Speaker tinkering · 6 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="7 of 9" hidden>
+                <img src="speaker_media/speaker7.jpg" alt="Speaker tinkering photo 7 of 9">
+                <figcaption>Speaker tinkering · 7 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="8 of 9" hidden>
+                <img src="speaker_media/speaker8.jpg" alt="Speaker tinkering photo 8 of 9">
+                <figcaption>Speaker tinkering · 8 of 9</figcaption>
+              </figure>
+              <figure class="carousel-slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="9 of 9" hidden>
+                <img src="speaker_media/speaker9.jpg" alt="Speaker tinkering photo 9 of 9">
+                <figcaption>Speaker tinkering · 9 of 9</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button" type="button" data-carousel-previous aria-controls="speaker-gallery-slides" aria-label="Previous speaker photo">← Previous</button>
+              <span class="carousel-status" data-carousel-status aria-live="polite" aria-atomic="true">1 of 9</span>
+              <button class="carousel-button" type="button" data-carousel-next aria-controls="speaker-gallery-slides" aria-label="Next speaker photo">Next →</button>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   </body>
