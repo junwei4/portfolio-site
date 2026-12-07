@@ -271,12 +271,12 @@ button { font: inherit; }
 .media-carousel { width: 100%; }
 .carousel-viewport {
   display: grid;
-  min-height: 360px;
+  height: clamp(360px, 65vh, 700px);
   place-items: center;
   padding: 16px;
   border: 1px solid rgb(35 52 71 / 20%);
   border-radius: 5px;
-  background: linear-gradient(145deg, #253746, #101820);
+  background: linear-gradient(145deg, #30424c 0%, #202b32 55%, #11181c 100%);
 }
 .carousel-slide {
   width: 100%;
@@ -290,7 +290,7 @@ button { font: inherit; }
   display: block;
   width: auto;
   max-width: 100%;
-  max-height: min(65vh, 640px);
+  max-height: min(50vh, 580px);
   margin: 0 auto;
   border-radius: 3px;
   object-fit: contain;
